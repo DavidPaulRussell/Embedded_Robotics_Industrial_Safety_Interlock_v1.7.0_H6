@@ -1,0 +1,54 @@
+{
+  "bound_cards": {
+    "anchors": 11,
+    "finished_future": 24,
+    "prompt_vault": 154,
+    "total": 178
+  },
+  "canonical_stages": [
+    "S10_HANDOFF",
+    "S9_HARDEN"
+  ],
+  "criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "evidence_files": [
+    "qualification/b09_core.json",
+    "validation/phase_5_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 5",
+  "gate5_criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "original_gate_present": false,
+  "pass": false,
+  "phase": 5,
+  "phase5_criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "phase5_pass": false,
+  "phase5_reason": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "phase5_status": "OPEN",
+  "phase_label": "Phase 5: Functional Safety Certification Pathway",
+  "probe": {
+    "metrics": {
+      "all_q31_exact": true,
+      "barriers": 3,
+      "cycles": 100000,
+      "fail_closed_cycles": 100000,
+      "power_loss_simulations": 500,
+      "truncations_detected": 500
+    },
+    "name": "b09_core",
+    "notes": "Safety interlock table, 100k fail-closed cycles and 500 log-truncation checks (software e_mono).",
+    "ok": true,
+    "target_misses": [
+      "static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)",
+      "24-hour HIL campaign NOT executed; no hardware-in-the-loop rig"
+    ]
+  },
+  "production_hold": true,
+  "reason": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+  "rg_gates": [
+    "RG7",
+    "RG8"
+  ],
+  "short_title": "Functional Safety Certification Pathway",
+  "status": "OPEN"
+}

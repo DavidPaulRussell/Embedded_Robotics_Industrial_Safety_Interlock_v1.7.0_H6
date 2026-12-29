@@ -1,0 +1,58 @@
+{
+  "bound_cards": {
+    "anchors": 19,
+    "finished_future": 48,
+    "prompt_vault": 108,
+    "total": 156
+  },
+  "canonical_stages": [
+    "S1_SCOPE",
+    "S2_SOURCE",
+    "S3_BOUNDARY",
+    "S4_PREP"
+  ],
+  "criterion": "Complete safety-barrier specification table with exact rational `Q31` constants and zero unspecified tolerances.",
+  "evidence_files": [
+    "qualification/b09_core.json",
+    "validation/phase_0_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 0",
+  "gate0_criterion": "Complete safety-barrier specification table with exact rational `Q31` constants and zero unspecified tolerances.",
+  "original_gate_present": true,
+  "pass": false,
+  "phase": 0,
+  "phase0_criterion": "Complete safety-barrier specification table with exact rational `Q31` constants and zero unspecified tolerances.",
+  "phase0_pass": false,
+  "phase0_reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b09_core.json, but the full original criterion is not met. Blocking/partial gaps: static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler); 24-hour HIL campaign NOT executed; no hardware-in-the-loop rig",
+  "phase0_status": "PARTIAL",
+  "phase_label": "Phase 0: Formal Safety-Envelope Specification & 8S Classification",
+  "probe": {
+    "metrics": {
+      "all_q31_exact": true,
+      "barriers": 3,
+      "cycles": 100000,
+      "fail_closed_cycles": 100000,
+      "power_loss_simulations": 500,
+      "truncations_detected": 500
+    },
+    "name": "b09_core",
+    "notes": "Safety interlock table, 100k fail-closed cycles and 500 log-truncation checks (software e_mono).",
+    "ok": true,
+    "target_misses": [
+      "static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)",
+      "24-hour HIL campaign NOT executed; no hardware-in-the-loop rig"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b09_core.json, but the full original criterion is not met. Blocking/partial gaps: static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler); 24-hour HIL campaign NOT executed; no hardware-in-the-loop rig",
+  "rg_gates": [
+    "RG0",
+    "RG1",
+    "RG2",
+    "RG3"
+  ],
+  "short_title": "Formal Safety-Envelope Specification & 8S Classification",
+  "status": "PARTIAL"
+}

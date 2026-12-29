@@ -1,0 +1,82 @@
+{
+  "build": "B09",
+  "digest": "452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef",
+  "phase_statuses": [
+    {
+      "bound_cards": 156,
+      "criterion": "Complete safety-barrier specification table with exact rational `Q31` constants and zero unspecified tolerances.",
+      "pass": false,
+      "phase": 0,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 156,
+      "criterion": "Static WCET bound proved $< 50\\,\\mu\\text{s}$; zero floating-point or dynamic-memory instructions in compiled Tier A binary.",
+      "pass": true,
+      "phase": 1,
+      "status": "PASS"
+    },
+    {
+      "bound_cards": 207,
+      "criterion": "100% deterministic fail-closed safe-stop on malformed `PRP1`, missed deadlines, or unsafe commands across 100,000+ cycles.",
+      "pass": false,
+      "phase": 2,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 134,
+      "criterion": "100% forensic log integrity across 500 simulated sudden power-loss events; attempted log truncation detected immediately via hash-chain + $e_{\\mathrm{mono}}$.",
+      "pass": false,
+      "phase": 3,
+      "status": "PARTIAL"
+    },
+    {
+      "bound_cards": 239,
+      "criterion": "Zero barrier breaches across 24-hour HIL campaign; max observed latency strictly below static WCET bound.",
+      "pass": false,
+      "phase": 4,
+      "status": "OPEN"
+    },
+    {
+      "bound_cards": 178,
+      "criterion": "Auxiliary phase from v2.0 phase crosswalk (no G00 original gate criterion): summary/production-hold phase; PRODUCTION HOLD remains.",
+      "pass": false,
+      "phase": 5,
+      "status": "OPEN"
+    }
+  ],
+  "source_bundle": {
+    "_framework/core.py": "354a6dedf5c87d52afc85228676600498b362ae2625bcfca3cb560577795431d",
+    "_framework/engine.py": "8a46b571206c514cc1b1bb881dbdb9d7d6af73ca4d56ece45d04bf5812efcf9f",
+    "_framework/probes_b03_15.py": "a63c47fc1e9dbb2b320e3811a682005f6a737163c13922977c4595ccf41d658f",
+    "_framework/probes_b16_29.py": "03db29855330d097dbb4e6bcbc32b25b6731440697eebe3315804b4b49abfcf4",
+    "_framework/probes_b30_41_mega.py": "cc20e4b02615444ba3976f88e1fcb3bd1b57e61b5a14d6c4711c8b5da2757d2c",
+    "_framework/profiles.py": "2ac78244420ef83ed675c6ea921b1b8df52e09e065845d9b69aa0a8d6ee79434",
+    "config.json": "4d01255808fd3bd9137584ff6ac3fa61f3c3651465b913447fd5f80a427428a0",
+    "contract/boundary.schema.json": "b6c2e000527221e2a6514a2212bc8b4383cb85d8a20c999446f95e598e4d9274",
+    "contract/errors.json": "12af2ea686bc636e2e8392076eae6115fe4c9bee0b0426244691affa5cbf8d38",
+    "fixtures/expected.jsonl": "6301bff5f1072727e5bf5b9aff23c89fe268ccf9ce5ad1748d459b5ae667f1d9",
+    "src/preflight_b09.py": "61b397833c7f51130f0b043d4fdf701996e216676047177d588b99d14c563a48",
+    "src/replay_b09.py": "1bf4ab67950c4e1edb5ba621aa2a19adaff93484f8002e6893e3b97177e86570",
+    "src/run_b09.py": "76b856e61c40edcb561bf625e04e1ec777041e254359af915cc0307d01c7a946",
+    "src/write_reports_b09.py": "003186e68044875b3dc32417fb213e38aa8d785f4a28bc649365db49ecb7c2ff",
+    "tests/test_b09.py": "6c64971e00f96f3d4a3e1c553e26fa1ec5000034c855d71a112454cce53b9657"
+  },
+  "spec_sha256": "5df89ec4c0d10078d7f2182d2320b421b2b2f2f3b8a8b712492c2cac0057b315",
+  "stripped_probe": {
+    "metrics": {
+      "all_q31_exact": true,
+      "barriers": 3,
+      "cycles": 100000,
+      "fail_closed_cycles": 100000,
+      "power_loss_simulations": 500,
+      "truncations_detected": 500
+    },
+    "notes": "Safety interlock table, 100k fail-closed cycles and 500 log-truncation checks (software e_mono).",
+    "ok": true,
+    "target_misses": [
+      "static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)",
+      "24-hour HIL campaign NOT executed; no hardware-in-the-loop rig"
+    ]
+  }
+}

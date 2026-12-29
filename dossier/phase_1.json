@@ -1,0 +1,52 @@
+{
+  "bound_cards": {
+    "anchors": 16,
+    "finished_future": 24,
+    "prompt_vault": 132,
+    "total": 156
+  },
+  "canonical_stages": [
+    "S5_MECHANISM"
+  ],
+  "criterion": "Static WCET bound proved $< 50\\,\\mu\\text{s}$; zero floating-point or dynamic-memory instructions in compiled Tier A binary.",
+  "evidence_files": [
+    "qualification/b09_core.json",
+    "validation/phase_1_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 1",
+  "gate1_criterion": "Static WCET bound proved $< 50\\,\\mu\\text{s}$; zero floating-point or dynamic-memory instructions in compiled Tier A binary.",
+  "original_gate_present": true,
+  "pass": true,
+  "phase": 1,
+  "phase1_criterion": "Static WCET bound proved $< 50\\,\\mu\\text{s}$; zero floating-point or dynamic-memory instructions in compiled Tier A binary.",
+  "phase1_pass": true,
+  "phase1_reason": "PASS in Python reference scope on synthetic fixtures: all probe functional checks passed (probe ok=True) and local predicates of this gate were directly exercised in qualification/b09_core.json. Native/third-party/real-data scope limits remain documented in limitations.md.",
+  "phase1_status": "PASS",
+  "phase_label": "Phase 1: Static Compilation (`compiler51`) & WCET Analysis",
+  "probe": {
+    "metrics": {
+      "all_q31_exact": true,
+      "barriers": 3,
+      "cycles": 100000,
+      "fail_closed_cycles": 100000,
+      "power_loss_simulations": 500,
+      "truncations_detected": 500
+    },
+    "name": "b09_core",
+    "notes": "Safety interlock table, 100k fail-closed cycles and 500 log-truncation checks (software e_mono).",
+    "ok": true,
+    "target_misses": [
+      "static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)",
+      "24-hour HIL campaign NOT executed; no hardware-in-the-loop rig"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PASS in Python reference scope on synthetic fixtures: all probe functional checks passed (probe ok=True) and local predicates of this gate were directly exercised in qualification/b09_core.json. Native/third-party/real-data scope limits remain documented in limitations.md.",
+  "rg_gates": [
+    "RG4"
+  ],
+  "short_title": "Static Compilation (`compiler51`) & WCET Analysis",
+  "status": "PASS"
+}

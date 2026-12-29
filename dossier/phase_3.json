@@ -1,0 +1,52 @@
+{
+  "bound_cards": {
+    "anchors": 14,
+    "finished_future": 12,
+    "prompt_vault": 122,
+    "total": 134
+  },
+  "canonical_stages": [
+    "S7_INTEGRATE"
+  ],
+  "criterion": "100% forensic log integrity across 500 simulated sudden power-loss events; attempted log truncation detected immediately via hash-chain + $e_{\\mathrm{mono}}$.",
+  "evidence_files": [
+    "qualification/b09_core.json",
+    "validation/phase_3_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 3",
+  "gate3_criterion": "100% forensic log integrity across 500 simulated sudden power-loss events; attempted log truncation detected immediately via hash-chain + $e_{\\mathrm{mono}}$.",
+  "original_gate_present": true,
+  "pass": false,
+  "phase": 3,
+  "phase3_criterion": "100% forensic log integrity across 500 simulated sudden power-loss events; attempted log truncation detected immediately via hash-chain + $e_{\\mathrm{mono}}$.",
+  "phase3_pass": false,
+  "phase3_reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b09_core.json, but the full original criterion is not met. Blocking/partial gaps: static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler); 24-hour HIL campaign NOT executed; no hardware-in-the-loop rig",
+  "phase3_status": "PARTIAL",
+  "phase_label": "Phase 3: Tamper-Evident Black-Box Recorder (`QJournal` + `e_mono`)",
+  "probe": {
+    "metrics": {
+      "all_q31_exact": true,
+      "barriers": 3,
+      "cycles": 100000,
+      "fail_closed_cycles": 100000,
+      "power_loss_simulations": 500,
+      "truncations_detected": 500
+    },
+    "name": "b09_core",
+    "notes": "Safety interlock table, 100k fail-closed cycles and 500 log-truncation checks (software e_mono).",
+    "ok": true,
+    "target_misses": [
+      "static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)",
+      "24-hour HIL campaign NOT executed; no hardware-in-the-loop rig"
+    ]
+  },
+  "production_hold": true,
+  "reason": "PARTIAL: Python reference probe functional checks passed (ok=True) on synthetic fixtures and local evidence is recorded in qualification/b09_core.json, but the full original criterion is not met. Blocking/partial gaps: static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler); 24-hour HIL campaign NOT executed; no hardware-in-the-loop rig",
+  "rg_gates": [
+    "RG5"
+  ],
+  "short_title": "Tamper-Evident Black-Box Recorder (`QJournal` + `e_mono`)",
+  "status": "PARTIAL"
+}

@@ -1,0 +1,52 @@
+{
+  "bound_cards": {
+    "anchors": 4,
+    "finished_future": 24,
+    "prompt_vault": 215,
+    "total": 239
+  },
+  "canonical_stages": [
+    "S8_VERIFY"
+  ],
+  "criterion": "Zero barrier breaches across 24-hour HIL campaign; max observed latency strictly below static WCET bound.",
+  "evidence_files": [
+    "qualification/b09_core.json",
+    "validation/phase_4_report.md",
+    "validation/replay.json",
+    "preflight/report.json"
+  ],
+  "gate": "Phase 4",
+  "gate4_criterion": "Zero barrier breaches across 24-hour HIL campaign; max observed latency strictly below static WCET bound.",
+  "original_gate_present": true,
+  "pass": false,
+  "phase": 4,
+  "phase4_criterion": "Zero barrier breaches across 24-hour HIL campaign; max observed latency strictly below static WCET bound.",
+  "phase4_pass": false,
+  "phase4_reason": "OPEN: PRODUCTION HOLD remains; explicit operator approval and full SQG/audit clearance were not reached. static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler); 24-hour HIL campaign NOT executed; no hardware-in-the-loop rig",
+  "phase4_status": "OPEN",
+  "phase_label": "Phase 4: Hardware-in-the-Loop (HIL) Adversarial & Regime-Shift Stress Test",
+  "probe": {
+    "metrics": {
+      "all_q31_exact": true,
+      "barriers": 3,
+      "cycles": 100000,
+      "fail_closed_cycles": 100000,
+      "power_loss_simulations": 500,
+      "truncations_detected": 500
+    },
+    "name": "b09_core",
+    "notes": "Safety interlock table, 100k fail-closed cycles and 500 log-truncation checks (software e_mono).",
+    "ok": true,
+    "target_misses": [
+      "static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)",
+      "24-hour HIL campaign NOT executed; no hardware-in-the-loop rig"
+    ]
+  },
+  "production_hold": true,
+  "reason": "OPEN: PRODUCTION HOLD remains; explicit operator approval and full SQG/audit clearance were not reached. static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler); 24-hour HIL campaign NOT executed; no hardware-in-the-loop rig",
+  "rg_gates": [
+    "RG6"
+  ],
+  "short_title": "Hardware-in-the-Loop (HIL) Adversarial & Regime-Shift Stress Test",
+  "status": "OPEN"
+}

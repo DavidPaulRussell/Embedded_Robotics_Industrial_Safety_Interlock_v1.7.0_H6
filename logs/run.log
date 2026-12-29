@@ -1,0 +1,5 @@
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B09] probe ok=True phases=6 digest=452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef
+[B09] metrics={"all_q31_exact": true, "barriers": 3, "cycles": 100000, "fail_closed_cycles": 100000, "power_loss_simulations": 500, "truncations_detected": 500}
+[B09] target_miss_1=static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)
+[B09] target_miss_2=24-hour HIL campaign NOT executed; no hardware-in-the-loop rig

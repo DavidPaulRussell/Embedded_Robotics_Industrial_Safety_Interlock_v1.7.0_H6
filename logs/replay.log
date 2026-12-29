@@ -1,0 +1,10 @@
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B09] cold replay pid=22732 digest=452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef baseline=452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef match=True
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B09] cold replay pid=20064 digest=452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef baseline=452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef match=True
+
+$ C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\python.exe src\replay_b09.py --out C:\Users\russe\.deepai-code\scratch\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\execution\B09_Embedded_Robotics_Industrial_Safety_Interlock\verification\replay\run2\digest.json
+In C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\repoagent_pydeps.pth: E:\Users\russe\Desktop\Repo Agents Cache (CSA-PK 2.0)\pydeps does not exist; skipping sys.path append
+[B09] cold replay pid=22668 digest=452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef baseline=452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef match=True
+
+$ C:\Users\russe\AppData\Local\Python\pythoncore-3.15-64\python.exe src\replay_b09.py --out C:\Users\russe\.deepai-code\scratch\2026-12-28-umf-8s-si-complete-portfolio-f22007fa\execution\B09_Embedded_Robotics_Industrial_Safety_Interlock\verification\replay\run3\digest.json

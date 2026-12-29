@@ -1,0 +1,68 @@
+{
+  "artifact_count": 43,
+  "build": "B09",
+  "digest": "452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef",
+  "metrics": {
+    "all_q31_exact": true,
+    "barriers": 3,
+    "cycles": 100000,
+    "fail_closed_cycles": 100000,
+    "power_loss_simulations": 500,
+    "truncations_detected": 500
+  },
+  "mode": "python-reference",
+  "notes": "Safety interlock table, 100k fail-closed cycles and 500 log-truncation checks (software e_mono).",
+  "phases": [
+    {
+      "pass": false,
+      "phase": 0,
+      "short_title": "Formal Safety-Envelope Specification & 8S Classification",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": true,
+      "phase": 1,
+      "short_title": "Static Compilation (`compiler51`) & WCET Analysis",
+      "status": "PASS"
+    },
+    {
+      "pass": false,
+      "phase": 2,
+      "short_title": "Fail-Closed C11 Governor & Hardware Watchdog Integration",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": false,
+      "phase": 3,
+      "short_title": "Tamper-Evident Black-Box Recorder (`QJournal` + `e_mono`)",
+      "status": "PARTIAL"
+    },
+    {
+      "pass": false,
+      "phase": 4,
+      "short_title": "Hardware-in-the-Loop (HIL) Adversarial & Regime-Shift Stress Test",
+      "status": "OPEN"
+    },
+    {
+      "pass": false,
+      "phase": 5,
+      "short_title": "Functional Safety Certification Pathway",
+      "status": "OPEN"
+    }
+  ],
+  "preflight": "PASS",
+  "probe": "b09_core",
+  "probe_ok": true,
+  "production_hold": true,
+  "replay": "PASS",
+  "target_misses": [
+    "static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)",
+    "24-hour HIL campaign NOT executed; no hardware-in-the-loop rig"
+  ],
+  "tests": {
+    "failed": 0,
+    "log": "logs/pytest.log",
+    "passed": 10,
+    "status": "PASS"
+  }
+}

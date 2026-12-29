@@ -1,0 +1,42 @@
+{
+  "schema": "neural-upgrade-performance/v1",
+  "build": "B09_Embedded_Robotics_Industrial_Safety_Interlock",
+  "workload_source": "build_fixture_affine_records",
+  "vectors": 20,
+  "fixture_parity_vectors": 20,
+  "evaluations_per_trial": 30000,
+  "trials": 3,
+  "affine_law_terms": 6,
+  "baseline_kind": "generic Python per-call term loop (core.py AffineLaw.evaluate equivalent)",
+  "upgraded_kind": "straight-line specialized Python evaluator with memo cache",
+  "bit_exact_parity": true,
+  "compiled_source_lines": 8,
+  "memo_cache_max_entries_used": 20,
+  "baseline_seconds_median": 0.033857,
+  "compiled_seconds_median": 0.013603,
+  "cached_seconds_median": 0.004236,
+  "baseline_qps": 886071.8,
+  "compiled_qps": 2205428.3,
+  "cached_qps": 7082821.8,
+  "speedup_compiled_vs_baseline": 2.489,
+  "speedup_cached_vs_baseline": 7.994,
+  "baseline_runs_seconds": [
+    0.038085,
+    0.033857,
+    0.022531
+  ],
+  "compiled_runs_seconds": [
+    0.011729,
+    0.013603,
+    0.016201
+  ],
+  "cached_runs_seconds": [
+    0.004236,
+    0.004209,
+    0.004252
+  ],
+  "python_version": "3.15.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "kit_application_node_wall_ms": 1249.26,
+  "node_version": "v26.13.1"
+}

@@ -1,0 +1,30 @@
+{
+  "baseline_digest": "452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef",
+  "build": "B09",
+  "cold_replay_count": 3,
+  "method": "3 fresh subprocess replays recompute timing-stripped digest from config+frozen bundle+probe result",
+  "runs": [
+    {
+      "digest": "452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef",
+      "match": true,
+      "pid": 22732,
+      "probe_ok": true,
+      "run": 1
+    },
+    {
+      "digest": "452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef",
+      "match": true,
+      "pid": 20064,
+      "probe_ok": true,
+      "run": 2
+    },
+    {
+      "digest": "452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef",
+      "match": true,
+      "pid": 22668,
+      "probe_ok": true,
+      "run": 3
+    }
+  ],
+  "status": "PASS"
+}

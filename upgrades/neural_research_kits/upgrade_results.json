@@ -1,0 +1,512 @@
+{
+  "schema": "neural-research-kit-upgrade/v1",
+  "upgrade_version": "1.0",
+  "build": "B09_Embedded_Robotics_Industrial_Safety_Interlock",
+  "config_seed": 332032,
+  "fixture_digest_sha256": "6301bff5f1072727e5bf5b9aff23c89fe268ccf9ce5ad1748d459b5ae667f1d9",
+  "fixture_records": 20,
+  "original_checksum_check": {
+    "path": "SHA256SUMS.txt",
+    "present": true,
+    "files_checked": 87,
+    "mismatches": [],
+    "mismatch_count": 0,
+    "missing": [],
+    "missing_count": 0,
+    "ignored_lines": 0,
+    "ok": true
+  },
+  "vendor": {
+    "manifest_sha256": "031c4067075ec7464202c1eb6b6bb892cb20ad9fb7b3abd71b55bb01305d3ad9",
+    "kit_count": 12,
+    "file_count": 59,
+    "bytes": 998052,
+    "files_verified": 59,
+    "ok": true
+  },
+  "kits": {
+    "count": 12,
+    "passed": 12,
+    "failed": 0,
+    "ids": [
+      "K01_Formula_Neural",
+      "K02_Sentence_Network",
+      "K03_Event_Memory",
+      "K04_Neural_Memory_Discovery",
+      "K05_Neural_Memory",
+      "K06_Question_Circuit",
+      "K07_Neural_Action",
+      "K08_Neural_Connection",
+      "K09_Memory_Growth",
+      "K10_Neural_Variable",
+      "K11_Active_Neural",
+      "K12_Ownership_Neural"
+    ],
+    "application_json_sha256": "a7a09f1aa15e353a2903c81c3c2f2442e7919a5fd6f3ec8993d0ff09685874a5",
+    "application_decode": {
+      "K01_Formula_Neural": {
+        "status": "PASS",
+        "checks_passed": 4,
+        "applied": {
+          "formula": "-4*x*y + 7*y*z - 5*z - 7",
+          "inputs": [
+            -1,
+            0,
+            3
+          ],
+          "output": -22,
+          "expected_exact_integer": -22,
+          "neurons": 4,
+          "trace": [
+            "xy = (1 \u2212 1) / 4 = 0",
+            "yz = (9 \u2212 9) / 4 = 0"
+          ]
+        }
+      },
+      "K02_Sentence_Network": {
+        "status": "PASS",
+        "checks_passed": 7,
+        "applied": {
+          "phrase": "possibly home to",
+          "expected_label": 4,
+          "classified_label": 4,
+          "encoder_consistent": true,
+          "transition_label": 1,
+          "transition_rank": 1,
+          "committed_equals_reference": true,
+          "dense_equals_reference": true
+        }
+      },
+      "K03_Event_Memory": {
+        "status": "PASS",
+        "checks_passed": 2,
+        "applied": {
+          "verb": "moves",
+          "destination": "pouch",
+          "item": "key",
+          "event": {
+            "verb": "moves",
+            "item": "key",
+            "dest": "pouch",
+            "when": null
+          },
+          "before": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "after": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "oracle_after": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "exact_oracle_parity": true,
+          "disabled_fire_identity": true
+        }
+      },
+      "K04_Neural_Memory_Discovery": {
+        "status": "PASS",
+        "checks_passed": 3,
+        "applied": {
+          "history": "...E.LELL",
+          "final_state_code": 5,
+          "joint_circuit_answer": 31,
+          "independent_scan_answer": 31,
+          "parity": true,
+          "selected_questions": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "K05_Neural_Memory": {
+        "status": "PASS",
+        "checks_passed": 4,
+        "applied": {
+          "story": "Key moves into pouch. Safe contains pouch.",
+          "focus": "key",
+          "hops": 2,
+          "answer_index": 2,
+          "answer_name": "safe",
+          "names": [
+            "key",
+            "pouch",
+            "safe"
+          ],
+          "reference_story_answer": "crate"
+        }
+      },
+      "K06_Question_Circuit": {
+        "status": "PASS",
+        "checks_passed": 5,
+        "applied": {
+          "question": "Has the coin ever been listed in Cedar?",
+          "selected_route": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "expected_route": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "world_index": 2,
+          "network_answer": 1,
+          "reader_answer": 1,
+          "calibration_ok": true
+        }
+      },
+      "K07_Neural_Action": {
+        "status": "PASS",
+        "checks_passed": 4,
+        "applied": {
+          "taught_lesson": "Delta was copied by Cedar.",
+          "taught_replay_exact": true,
+          "board": {
+            "atlas": [
+              1,
+              1,
+              0
+            ],
+            "beacon": [
+              1,
+              1,
+              1
+            ],
+            "cedar": [
+              1,
+              0,
+              0
+            ],
+            "delta": [
+              1,
+              0,
+              1
+            ]
+          },
+          "sentence": "Delta supplemented Beacon.",
+          "verb": "supplemented",
+          "next_board": {
+            "atlas": [
+              1,
+              1,
+              0
+            ],
+            "beacon": [
+              1,
+              1,
+              1
+            ],
+            "cedar": [
+              1,
+              0,
+              0
+            ],
+            "delta": [
+              1,
+              0,
+              1
+            ]
+          },
+          "teacher_effect_equal": true
+        }
+      },
+      "K08_Neural_Connection": {
+        "status": "PASS",
+        "checks_passed": 8,
+        "applied": {
+          "boards_tested": 8,
+          "all_exact_teacher_parity": true,
+          "witness": {
+            "board": 866,
+            "predicted": 867,
+            "expected": 867
+          },
+          "pairs": [
+            {
+              "board": 866,
+              "predicted": 867,
+              "expected": 867
+            },
+            {
+              "board": 1079,
+              "predicted": 119,
+              "expected": 119
+            }
+          ]
+        }
+      },
+      "K09_Memory_Growth": {
+        "status": "PASS",
+        "checks_passed": 11,
+        "applied": {
+          "known_final_boards": [
+            2,
+            3,
+            2,
+            3
+          ],
+          "known_finals": [
+            {
+              "board": 2,
+              "state": 0
+            },
+            {
+              "board": 3,
+              "state": 0
+            },
+            {
+              "board": 2,
+              "state": 0
+            },
+            {
+              "board": 3,
+              "state": 0
+            }
+          ],
+          "build_sequence": [
+            866,
+            1379,
+            563,
+            1591
+          ],
+          "build_sequence_outputs": [
+            {
+              "board": 867,
+              "state": 1
+            },
+            {
+              "board": 355,
+              "state": 0
+            },
+            {
+              "board": 1651,
+              "state": 1
+            },
+            {
+              "board": 1655,
+              "state": 2
+            }
+          ],
+          "shared_checks": 6,
+          "shared_witness": [
+            {
+              "state": 0,
+              "board": 866,
+              "main": {
+                "board": 867,
+                "state": 1
+              },
+              "shared": {
+                "board": 867,
+                "side": 1,
+                "state": 1
+              }
+            },
+            {
+              "state": 0,
+              "board": 1379,
+              "main": {
+                "board": 355,
+                "state": 0
+              },
+              "shared": {
+                "board": 355,
+                "side": 0,
+                "state": 0
+              }
+            }
+          ],
+          "shared_slot": 9,
+          "recurrent_state_bounds_ok": true,
+          "shared_transfer_runtime_ok": true
+        }
+      },
+      "K10_Neural_Variable": {
+        "status": "PASS",
+        "checks_passed": 8,
+        "applied": {
+          "known_cases_passed": 5,
+          "known_cases": [
+            {
+              "graph": "pair",
+              "inputs": [
+                132,
+                132,
+                32
+              ],
+              "final_board": 48
+            },
+            {
+              "graph": "xor",
+              "inputs": [
+                132,
+                132,
+                32
+              ],
+              "final_board": 32
+            },
+            {
+              "graph": "rare",
+              "inputs": [
+                8,
+                8,
+                2,
+                32
+              ],
+              "final_board": 32
+            },
+            {
+              "graph": "rare",
+              "inputs": [
+                8,
+                8,
+                0,
+                32
+              ],
+              "final_board": 48
+            },
+            {
+              "graph": "original",
+              "inputs": [
+                512,
+                512,
+                0,
+                0,
+                2
+              ],
+              "final_board": 3
+            }
+          ],
+          "chosen_graph": "pair",
+          "build_sequence": [
+            304,
+            307,
+            561,
+            820
+          ],
+          "outputs": [
+            {
+              "board": 304,
+              "state": 0
+            },
+            {
+              "board": 371,
+              "state": 0
+            },
+            {
+              "board": 1648,
+              "state": 0
+            },
+            {
+              "board": 820,
+              "state": 0
+            }
+          ],
+          "state_bounds_ok": true
+        }
+      },
+      "K11_Active_Neural": {
+        "status": "PASS",
+        "checks_passed": 8,
+        "applied": {
+          "known_atlas_bits": [
+            0,
+            1,
+            1
+          ],
+          "active_study_reason": "passed bounded audit",
+          "active_query_count": 26,
+          "active_model_compiled": true,
+          "active_verified_words": [
+            {
+              "word": ".M..K",
+              "observed": 1,
+              "predicted": 1
+            },
+            {
+              "word": "M..MK",
+              "observed": 0,
+              "predicted": 0
+            },
+            {
+              "word": "MMMMK",
+              "observed": 0,
+              "predicted": 0
+            }
+          ],
+          "saved_graphs_tested": 3
+        }
+      },
+      "K12_Ownership_Neural": {
+        "status": "PASS",
+        "checks_passed": 5,
+        "applied": {
+          "claim_sentence": "Eve claims the green coin.",
+          "claim_item_index": 7,
+          "claim_inferred_owner": "Eve",
+          "owns_sentence": "Eve owns the green coin.",
+          "owns_item_index": 7,
+          "owns_inferred_owner": "Eve",
+          "operator_claim_prefix": [
+            5,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "performance_correctness": {
+    "bit_exact_parity": true,
+    "vectors_checked": 20,
+    "fixture_parity_vectors": 20,
+    "workload_source": "build_fixture_affine_records",
+    "compiled_evaluator": true,
+    "memo_cache": true,
+    "timings_location": "performance_report.json (excluded from stable results)"
+  },
+  "original_build_files_untouched": true,
+  "new_files_only": true,
+  "production_hold_unchanged": true,
+  "scope": "deterministic offline JS neural-circuit kits + bit-exact Python affine-law specialization/memoization"
+}

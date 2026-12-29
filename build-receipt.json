@@ -1,0 +1,98 @@
+{
+  "all_gates_green": false,
+  "artifacts": {
+    "count": 43,
+    "manifest_sha256": "da964d4bf154e46c2bdc3508ecdbb548875da62bb6fbe5458f06414388fe0db8",
+    "total_bytes": 152443
+  },
+  "build_id": "UMF8S-B09",
+  "digest": "452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef",
+  "digest_algorithm": "sha256 canonical json v1 timing-stripped",
+  "execution_id": "B09-refimpl-python-1.0.0",
+  "gate_summary": {
+    "active_gate_phases": 5,
+    "auxiliary_open_phases": 1,
+    "blocked": 0,
+    "open": 1,
+    "partial": 3,
+    "pass": 1
+  },
+  "gates": {
+    "phase_0": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "PARTIAL"
+    },
+    "phase_1": {
+      "original_gate_present": true,
+      "pass": true,
+      "status": "PASS"
+    },
+    "phase_2": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "PARTIAL"
+    },
+    "phase_3": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "PARTIAL"
+    },
+    "phase_4": {
+      "original_gate_present": true,
+      "pass": false,
+      "status": "OPEN"
+    },
+    "phase_5": {
+      "original_gate_present": false,
+      "pass": false,
+      "status": "OPEN"
+    }
+  },
+  "mode": "python-reference-on-synthetic-fixtures",
+  "preflight": {
+    "informational_failed": [
+      "c11_compiler_available",
+      "tex_toolchain_available",
+      "verilator_iverilog_available",
+      "tpm_or_hsm_available",
+      "linux_target_available",
+      "cuda_gpu_available"
+    ],
+    "overall": "PASS",
+    "required_checks": 17,
+    "required_ok": 17
+  },
+  "probe": {
+    "name": "b09_core",
+    "ok": true,
+    "target_misses": [
+      "static WCET bound < 50 us and C11 binary with zero float/dynamic memory NOT built (no C11 compiler)",
+      "24-hour HIL campaign NOT executed; no hardware-in-the-loop rig"
+    ]
+  },
+  "production_hold": true,
+  "registry": {
+    "anchors_open": 80,
+    "cards_bound": 1070,
+    "cards_claimed_satisfied": 0,
+    "ff_locations": 12,
+    "paired_locations": 27,
+    "pv_locations": 15
+  },
+  "replay": {
+    "baseline_digest": "452ad9feeb06628ee9e5052eabb8872e44acb5598df7934307efbb67808fccef",
+    "runs": 3,
+    "status": "PASS"
+  },
+  "source_spec": "MPW-UMF-8S-009",
+  "spec_file": "01_Modular_Master_Prompts_001_041/09_Embedded_Robotics_Industrial_Safety_Interlock_Master_Prompt_Workflow.md",
+  "spec_sha256": "5df89ec4c0d10078d7f2182d2320b421b2b2f2f3b8a8b712492c2cac0057b315",
+  "status": "Python reference implementation executed on synthetic fixtures; honest gate labels; PRODUCTION HOLD remains",
+  "tests": {
+    "failed": 0,
+    "log": "logs/pytest.log",
+    "passed": 10,
+    "status": "PASS"
+  }
+}
